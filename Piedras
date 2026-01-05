@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>La Piedra y su Trabajo - Tecnología 3º ESO</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(120deg,#dde6f0,#f7f9fc)}
+header{background:#0b3c5d;color:white;padding:40px;text-align:center}
+header h1{margin:0;font-size:3em}
+nav{background:#072a3d;padding:10px;position:sticky;top:0}
+nav a{color:white;margin:0 10px;text-decoration:none;font-weight:600}
+section{max-width:1200px;margin:auto;padding:40px}
+.card{background:white;border-radius:20px;padding:20px;box-shadow:0 6px 15px rgba(0,0,0,0.15);transition:transform .2s}
+.card:hover{transform:scale(1.02)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.timeline{border-left:4px solid #0b3c5d;padding-left:20px}
+.timeline div{margin:20px 0}
+footer{background:#0b3c5d;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>La piedra: tipos, características y procesos</h1>
+<p>Tecnología – 3º ESO</p>
+</header>
+<nav>
+<a href="#intro">Introducción</a>
+<a href="#tipos">Tipos de piedra</a>
+<a href="#caracteristicas">Características</a>
+<a href="#proceso">Procesos</a>
+<a href="#usos">Usos</a>
+</nav>
+<section id="intro">
+<div class="card">
+<h2>Introducción</h2>
+<p>La piedra es uno de los materiales de construcción más antiguos utilizados por el ser humano. Desde la Prehistoria hasta la actualidad, ha sido esencial para crear herramientas, viviendas, esculturas y monumentos. Hoy en día se sigue usando gracias a sus excelentes propiedades mecánicas y estéticas.</p>
+</div>
+</section>
+<section id="tipos">
+<h2>Tipos de piedra</h2>
+<div class="grid">
+<div class="card"><h3>Granito</h3><p>Roca ígnea muy dura y resistente. Se utiliza en encimeras, fachadas y pavimentos por su gran durabilidad.</p></div>
+<div class="card"><h3>Mármol</h3><p>Roca metamórfica muy apreciada en esculturas y decoración. Fácil de pulir y con vetas muy decorativas.</p></div>
+<div class="card"><h3>Caliza</h3><p>Roca sedimentaria blanda, fácil de trabajar. Se emplea en edificios históricos.</p></div>
+<div class="card"><h3>Pizarra</h3><p>Se separa en láminas finas. Ideal para tejados y suelos rústicos.</p></div>
+<div class="card"><h3>Arenisca</h3><p>Formada por granos de arena. Usada en muros y fachadas.</p></div>
+</div>
+</section>
+<section id="caracteristicas">
+<h2>Características principales</h2>
+<div class="grid">
+<div class="card"><h3>Dureza</h3><p>Capacidad para resistir rayaduras y golpes.</p></div>
+<div class="card"><h3>Porosidad</h3><p>Algunas piedras absorben agua, lo que puede provocar deterioro.</p></div>
+<div class="card"><h3>Resistencia</h3><p>Aguantan mucho peso y presión.</p></div>
+<div class="card"><h3>Textura</h3><p>Puede ser lisa, rugosa o granulada.</p></div>
+</div>
+</section>
+<section id="proceso">
+<h2>Proceso de trabajo de la piedra</h2>
+<div class="timeline">
+<div><strong>1. Corte inicial:</strong> Separar grandes bloques con sierras, cuñas o hilo diamantado.</div>
+<div><strong>2. Labra fina:</strong> Dar forma con cinceles y herramientas de precisión.</div>
+<div><strong>3. Cepillado:</strong> Nivelar superficies.</div>
+<div><strong>4. Acabados:</strong> Pulido, lijado o texturizado.</div>
+<div><strong>5. Cincelado y grabado:</strong> Crear relieves y decoraciones.</div>
+<div><strong>6. Lijado y bruñido:</strong> Preparar para pulido final.</div>
+<div><strong>Corte por agua:</strong> Usa agua a alta presión para cortes limpios sin generar calor.</div>
+</div>
+</section>
+<section id="usos">
+<h2>Usos de la piedra</h2>
+<div class="grid">
+<div class="card"><h3>Construcción</h3><p>Edificios, puentes, muros y pavimentos.</p></div>
+<div class="card"><h3>Decoración</h3><p>Esculturas, fuentes y fachadas.</p></div>
+<div class="card"><h3>Hogar</h3><p>Encimeras, suelos y baños.</p></div>
+</div>
+</section>
+<footer>
+<p>Trabajo realizado por: ____________________</p>
+<p>Curso: 3º ESO</p>
+</footer>
+</body>
+</html>
